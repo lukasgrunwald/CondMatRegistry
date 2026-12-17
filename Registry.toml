@@ -7,6 +7,7 @@ description = "Private repository containing (mainly) research code."
 49db6aea-5aa9-4eed-8ff3-7f43b40eac63 = { name = "GregoryIntegrators", path = "G/GregoryIntegrators" }
 57bfc871-17ad-47bf-8429-c0485d8290d3 = { name = "PrivateRegistryDebugger", path = "P/PrivateRegistryDebugger" }
 8523ee09-f87b-436d-8687-f5a8240ec6b7 = { name = "MyPlot", path = "M/MyPlot" }
+8eb03928-e61c-4cd2-99b0-eb15c6e99e14 = { name = "EMEnvironment", path = "E/EMEnvironment" }
 caac3ea5-a678-4878-8bc7-c03e822dd383 = { name = "GFFT", path = "G/GFFT" }
 d27c24bd-84bf-4c52-914b-d12f8784db43 = { name = "LadderOperators", path = "L/LadderOperators" }
 ddafdd3f-bffb-4613-bf4c-94e59b398e54 = { name = "PConv", path = "P/PConv" }
